@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Companion-opposite:** **freenergyme** — freenergyme is the organism's craving to *minimize* surprise; shannonme is the gift that only surprise can carry. Together they bound the prediction-pair: the comfort of the expected (freenergyme the minimize-pole) and the news of the unexpected (shannonme the carry-pole).
 - **Kin in the mathema-family:** **kolmogorovme** — kolmogorovme measures the object itself (the shortest program); shannonme measures the source (its expected surprise). One weighs a single string (kolmogorovme the object-pole), the other weighs the spring it flows from (shannonme the source-pole).
 - **Stands with:** **landauerme** — landauerme prices the forgetting (erasure costs heat); shannonme prices the learning (news costs surprise). The thermodynamic and informational poles of one economy of knowing: landauerme the cost-pole, shannonme the news-pole.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
